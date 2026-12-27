@@ -7,6 +7,10 @@
 #
 # Usage:
 # python3 torrent_run.py --out_dir "/path/to/Downloads"
+# Then this asks for link, if you do not have the link
+# just enter then ask for .torrent file and 
+# please give the .torrent file with the path
+# Ex - XXXX/ffff/fv.torrent
 
 import os
 import argparse
